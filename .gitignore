@@ -1,0 +1,38 @@
+# Secrets and credentials
+.env
+.env.*
+*.env
+*credential*
+*secret*
+*.key
+*.pem
+*.pfx
+*.p12
+*token*
+*cookie*
+id_rsa*
+
+# Session and capture artifacts
+*.har
+*.saz
+*.burp
+*.pcap
+*.pcapng
+
+# Local outputs
+output/
+results/
+logs/
+*.log
+tmp/
+temp/
+*.tmp
+*.bak
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+node_modules/
